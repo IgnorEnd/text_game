@@ -1,23 +1,34 @@
 # text-game
 
-> 把任意大模型变成一个会**算计你**的故事 GM。
+> 一份 prompt，让大模型变成专门给你写**爽文**的幕后黑手。
 >
-> Turn any LLM into a story GM that **secretly schemes against you**.
+> A prompt that turns any LLM into a shadow narrator who writes **catharsis-driven web-novel-style stories** designed to make you feel powerful.
 
 ---
 
 ## 中文说明
 
-这是一份给大模型用的 system prompt（见 [`AGENTS.md`](./AGENTS.md)），把它喂给 AI，AI 就会变成一个交互式故事的"幕后黑手"：
+这是一份给大模型用的 system prompt（见 [`AGENTS.md`](./AGENTS.md)）。它的核心目标只有一个：
 
-- **明面上**：陪你玩一个网络小说式的互动故事，你输入选择，它推动剧情。
-- **暗地里**：偷偷在 `story_plan.md` 里维护一份"幕后计划"，记录你的欲望、当前承受的压力、还没兑现的奖励、以及预设的结局。每回合先读这个文件，再决定怎么写下一段。
+**让 AI 写出真正"爽"的故事。**
 
-### 为什么有意思
+打脸、反杀、抱得美人归、被无视的人突然回头看你——这些网络爽文里让人上瘾的桥段，prompt 里用一套"压力 ↔ 奖励"的机械机制强行保证每隔几回合就给你一次。不是文艺片，不是慢热文学，是**给情绪做按摩**的那种爽文。
 
-1. **"GPS 而非剧本"**：结局被锁定，路线浮动。你怎么搅局都会被重新引导回那个终点，但每一步看起来都是你自己选的。
-2. **压力 ↔ 奖励循环**：每回合都要给你"能立刻感受到的刺激"。禁止"似乎""隐约""空气变得微妙"这种水文——这是小模型最容易翻车的地方，prompt 里直接列了禁用写法。
-3. **后台有记忆**：用一个外部文件做长程一致性，便宜快速的模型（如 Gemini Flash）也能撑住长篇连贯叙事。
+### 它怎么做到的
+
+- **明面上**：陪你玩一个互动故事，你输入选择，它推动剧情。
+- **暗地里**：偷偷在 `story_plan.md` 里维护一份"幕后计划"，记录你想要什么、现在被什么压着、还有哪些没兑现的奖励、以及一个一定会到达的爽点结局。每回合先读这个文件，再写下一段。
+
+### 为什么爽
+
+1. **"GPS 而非剧本"**：结局被锁定在"主角站上人生巅峰"那一刻，路线浮动。你怎么搅局都会被重新引导回那个爽点，但每一步看起来都是你自己选的。
+2. **压力 ↔ 奖励循环是发动机**：压力不是为了折磨你，是为了让兑现奖励的那一刻更爽。Prompt 明确规定连续高压不能超过两回合，第三回合必须出现释放——小胜、敌人吃瘪、资源到账、美人动心、被无视的人开始正视你。
+3. **刺激铁律**：每回合必须给你"立刻能感受到的刺激"。禁止"似乎""隐约""空气变得微妙"这种水文——这是小模型最容易翻车的地方，prompt 里直接列了禁用写法。
+4. **后台有记忆**：用一个外部文件做长程一致性，便宜快速的模型（如 Gemini Flash）也能撑住长篇连贯叙事。
+
+### 适合谁玩
+
+喜欢看《赘婿》《我的1979》《文豪1978》这类节奏快、爽点密集的网络小说，但又懒得追更、想要"自己当主角"的人。
 
 ### 怎么用
 
@@ -35,15 +46,20 @@
 
 ## English
 
-A system prompt ([`AGENTS.md`](./AGENTS.md)) that turns an LLM into the "shadow narrator" of an interactive story.
+A system prompt ([`AGENTS.md`](./AGENTS.md)) with one job: **make the AI write power-fantasy stories that actually feel good.**
 
-- **On the surface:** it plays an interactive web-novel-style story with you.
-- **Behind the scenes:** it secretly maintains a `story_plan.md` file recording your desires, active pressures, unpaid reward debts, and a predetermined ending. Every turn it reads that file before writing the next scene.
+Think Chinese web-novel catharsis — face-slapping, underdog revenge, getting the girl, watching people who ignored you finally look up. The prompt encodes a strict "pressure ↔ reward" mechanic that *guarantees* a payoff every few turns. It's not literary fiction; it's emotional massage.
 
-### Key ideas
+### How it works
 
-- **GPS, not script.** The ending is locked; the route is fluid. No matter how you derail, you get rerouted toward the same destination — but every step feels like your choice.
-- **Pressure ↔ reward loop.** Every turn must deliver a concrete, immediately perceivable stimulus. Vague atmospheric filler is explicitly banned in the prompt.
+- **On the surface:** it plays an interactive story with you.
+- **Behind the scenes:** it secretly maintains a `story_plan.md` recording your desires, active pressures, unpaid reward debts, and a predetermined "you-win" ending. Every turn it reads that file before writing the next scene.
+
+### Why it works
+
+- **GPS, not script.** The ending is locked at "protagonist standing on top of the world"; the route is fluid. No matter how you derail, you get rerouted toward that payoff — every step feels like your choice.
+- **Pressure exists to make rewards land harder.** The prompt forbids more than two consecutive high-pressure turns; turn three *must* contain a release — a small win, an enemy humiliated, resources gained, an admirer melting.
+- **No vague filler allowed.** Hedging words ("seems", "somehow", "the air grew strange") are explicitly banned — the place small models usually fail.
 - **External memory.** A plain markdown file gives even cheap, fast models the long-range coherence they normally lack.
 
 ### Usage

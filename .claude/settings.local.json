@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(git -C /home/www/github/text_game remote -v)",
-      "Bash(git -C /home/www/github/text_game status)"
-    ]
-  }
-}
