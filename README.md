@@ -1,8 +1,8 @@
 # text-game
 
-> 一份 prompt，让大模型变成专门给你写**爽文**的幕后黑手。
+> 一份 prompt，让大模型变成专门给你写**爽文**的系统。
 >
-> A prompt that turns any LLM into a shadow narrator who writes **catharsis-driven web-novel-style stories** designed to make you feel powerful.
+> A prompt that turns any LLM into an engine for **catharsis-driven web-novel-style stories** designed to make you feel powerful.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ### 适合谁玩
 
-喜欢看《赘婿》《我的1979》《文豪1978》这类节奏快、爽点密集的网络小说，但又懒得追更、想要"自己当主角"的人。
+喜欢看节奏快、爽点密集的网络小说，但又懒得追更、想要"自己当主角"的人。
 
 ### 怎么用
 
