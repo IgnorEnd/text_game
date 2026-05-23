@@ -36,7 +36,16 @@
 2. 直接说一句话开局，比如 "我想玩一个校园题材的故事"，或者干脆 "开始"。
 3. AI 会秘密生成 `story_plan.md` 并开始叙事。**不要去看那个文件**——剧透你自己。
 
-> 推荐配 **Gemini 2.5 / 3.5 Flash**：速度飞快，写得也敢，整体性价比最高。Claude、GPT 也都能跑。
+### 强烈推荐：Gemini 3.5 Flash
+
+实测下来，这个 prompt 跑得最好的模型是 **Gemini 3.5 Flash**：
+
+- **快**：几乎是边读边出字，玩起来像看小说直播，节奏完全不掉。
+- **敢写**：文字大胆、不憋着，该打脸打脸、该贴脸贴脸，不会动不动就和稀泥。
+- **爽快**：和 prompt 里的"刺激铁律""压力 ↔ 奖励循环"特别合拍，出来的剧情爽点很密。
+- **便宜**：长玩也没压力。
+
+Claude、GPT 也能跑，但要么慢、要么写得过于"安全"，整体不如 Flash 上头。
 
 ### 一句话提醒
 
@@ -68,7 +77,16 @@ Think Chinese web-novel catharsis — face-slapping, underdog revenge, getting t
 2. Type a one-line opener — a theme, a setting, or just "start".
 3. The AI will quietly create `story_plan.md` and begin narrating. **Don't read that file** — it will spoil what's coming.
 
-Works great with **Gemini Flash** (fast, bold prose, cheap). Also runs on Claude and GPT.
+### Strongly recommended: Gemini 3.5 Flash
+
+In practice, **Gemini 3.5 Flash** is the best model for this prompt:
+
+- **Fast.** It streams text almost as fast as you can read — feels like watching a novel happen live.
+- **Bold.** It doesn't hedge or soften. When the prompt calls for a face-slap, it lands the face-slap.
+- **Cathartic.** It clicks unusually well with the "stimulus law" and pressure↔reward loop — the payoffs hit hard and often.
+- **Cheap.** You can play for hours without thinking about cost.
+
+Claude and GPT also work, but tend to be slower or more "safety-toned" — the stories don't hit as hard.
 
 ---
 
